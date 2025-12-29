@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and manage your shopping cart - Retro Watercolor Clipart Store">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shopping Cart | Retro Watercolor Clipart Store">
+  <meta property="og:description" content="Review your selected watercolor clipart items">
+  <title>Shopping Cart | Retro Watercolor Clipart Store</title>
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <!-- Loading Spinner -->
+  <div class="loader-overlay">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">✨ RetroClips</a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="cart.html" class="cart-icon">
+        🛒
+        <span class="cart-count">0</span>
+      </a>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page-content">
+    <section class="cart-page">
+      <div class="container">
+        <h1 class="section-title">🛒 Your Cart</h1>
+
+        <div class="cart-container">
+          <!-- Cart Items -->
+          <div class="cart-items">
+            <!-- Cart items will be loaded by JavaScript -->
+          </div>
+
+          <!-- Cart Summary -->
+          <div class="cart-summary">
+            <h3>Order Summary</h3>
+
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span class="summary-subtotal price">$0.00</span>
+            </div>
+
+            <div class="summary-row">
+              <span>Tax (8%)</span>
+              <span class="summary-tax price">$0.00</span>
+            </div>
+
+            <div class="summary-row total">
+              <span>Total</span>
+              <span class="summary-total price">$0.00</span>
+            </div>
+
+            <button class="btn btn-primary" onclick="handleCheckout()">
+              🛒 Proceed to Checkout
+            </button>
+
+            <p style="text-align: center; font-size: 0.875rem; color: var(--color-text-muted); margin-top: 1rem;">
+              🔒 Secure checkout coming soon!
+            </p>
+
+            <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 2px dashed var(--color-peach);">
+              <p style="font-size: 0.875rem; color: var(--color-text-muted); text-align: center;">
+                💳 Payment methods accepted:<br>
+                <strong>Credit Card, PayPal, Apple Pay</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Continue Shopping -->
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="gallery.html" class="btn btn-secondary">← Continue Shopping</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="container">
+      <div class="newsletter">
+        <h3>Join Our Creative Community! 🎨</h3>
+        <p>Subscribe to get exclusive discounts, new arrivals, and creative inspiration delivered to your inbox!</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); cart.showNotification('Thanks for subscribing! 🎨');">
+          <input type="email" class="form-input" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-section">
+          <h3>✨ RetroClips</h3>
+          <p>Beautiful hand-painted watercolor clipart inspired by 80s-90s vintage aesthetics. Made with love for creative minds!</p>
+          <div class="social-links">
+            <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">📷</a>
+            <a href="https://pinterest.com" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">📌</a>
+            <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">🐦</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <div class="footer-links">
+            <a href="gallery.html?category=flowers">Flowers</a>
+            <a href="gallery.html?category=nature">Nature</a>
+            <a href="gallery.html?category=animals">Animals</a>
+            <a href="gallery.html?category=patterns">Patterns</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Support</h3>
+          <div class="footer-links">
+            <a href="contact.html">FAQ</a>
+            <a href="contact.html">Shipping</a>
+            <a href="contact.html">Returns</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Made with 💕 and lots of coffee | © 2025 RetroClips Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    function handleCheckout() {
+      if (cart.items.length === 0) {
+        cart.showNotification('Your cart is empty!');
+        return;
+      }
+
+      // Show demo checkout message
+      cart.showNotification('Checkout coming soon! 🛒');
+
+      // In production, this would redirect to payment processor
+      // For demo, we show the message above
+    }
+
+    // Initialize cart on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      cart.renderCart();
+    });
+  </script>
+</body>
+</html>

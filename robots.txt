@@ -1,0 +1,11 @@
+# Robots.txt for Retro Watercolor Clipart Store
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://retro-watercolor-store.netlify.app/sitemap.xml
+
+# Disallow admin/private pages
+Disallow: /admin/
+Disallow: /api/
+Disallow: /cart.html

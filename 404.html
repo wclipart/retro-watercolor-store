@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>404 - Page Not Found | Retro Watercolor Clipart Store</title>
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+    .error-page {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading Spinner -->
+  <div class="loader-overlay">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">✨ RetroClips</a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="cart.html" class="cart-icon">
+        🛒
+        <span class="cart-count">0</span>
+      </a>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 404 Content -->
+  <main class="page-content">
+    <section class="error-page">
+      <div class="container">
+        <div class="error-content">
+          <div class="error-illustration">🎨</div>
+          <div class="error-404">404</div>
+          <h1 class="error-title">Oops! This Page Got Lost! 😅</h1>
+          <p class="error-message">
+            Looks like this clipart collection doesn't exist. Maybe it flew away with the butterflies?
+            Don't worry, we'll help you find your way back!
+          </p>
+
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="index.html" class="btn btn-primary">🏠 Go Home</a>
+            <a href="gallery.html" class="btn btn-secondary">🛍️ Browse Gallery</a>
+          </div>
+
+          <div style="margin-top: 3rem; padding: 2rem; background: var(--color-white); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); max-width: 500px; margin-left: auto; margin-right: auto;">
+            <h3 style="font-family: var(--font-display); font-size: 1.5rem; color: var(--color-coral); margin-bottom: 1rem; text-align: center;">
+              While You're Here...
+            </h3>
+            <p style="text-align: center; color: var(--color-text-light); margin-bottom: 1.5rem;">
+              Check out our newest collections:
+            </p>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+              <a href="gallery.html?category=flowers" style="text-align: center; padding: 1rem; background: var(--color-cream); border-radius: var(--radius-md); transition: transform var(--transition-normal);">
+                <div style="font-size: 2rem;">🌸</div>
+                <div style="font-size: 0.875rem; color: var(--color-text);">Flowers</div>
+              </a>
+              <a href="gallery.html?category=animals" style="text-align: center; padding: 1rem; background: var(--color-cream); border-radius: var(--radius-md); transition: transform var(--transition-normal);">
+                <div style="font-size: 2rem;">🦋</div>
+                <div style="font-size: 0.875rem; color: var(--color-text);">Animals</div>
+              </a>
+              <a href="gallery.html?category=patterns" style="text-align: center; padding: 1rem; background: var(--color-cream); border-radius: var(--radius-md); transition: transform var(--transition-normal);">
+                <div style="font-size: 2rem;">🎨</div>
+                <div style="font-size: 0.875rem; color: var(--color-text);">Patterns</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding-top: 0;">
+        <p>Made with 💕 and lots of coffee | © 2025 RetroClips Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

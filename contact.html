@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Retro Clipart Store - We'd love to hear from you! Send us a message with questions, feedback, or custom order requests.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Us | Retro Watercolor Clipart Store">
+  <meta property="og:description" content="Get in touch with our team - we're here to help!">
+  <title>Contact Us | Retro Watercolor Clipart Store</title>
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <!-- Loading Spinner -->
+  <div class="loader-overlay">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">✨ RetroClips</a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <a href="cart.html" class="cart-icon">
+        🛒
+        <span class="cart-count">0</span>
+      </a>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="page-content">
+    <section class="contact-page">
+      <div class="container">
+        <h1 class="section-title">Get in Touch! 💌</h1>
+
+        <div class="contact-layout">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h2>We'd Love to Hear From You!</h2>
+            <p>
+              Have a question about our products? Need help with an order? Want to request a custom design?
+              We're here to help and would love to hear from you!
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">📧</div>
+                <div class="contact-item-text">hello@retrotclips.com</div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-item-text">Creative Studio, Internet</div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">⏰</div>
+                <div class="contact-item-text">Mon - Fri: 9AM - 5PM EST</div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📱</div>
+                <div class="contact-item-text">Response within 24-48 hours</div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+              <p style="font-weight: 600; margin-bottom: 1rem;">Follow us on social media:</p>
+              <div class="social-links">
+                <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">📷</a>
+                <a href="https://pinterest.com" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">📌</a>
+                <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">🐦</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrapper">
+            <h2>Send a Message</h2>
+
+            <form class="contact-form" id="contact-form">
+              <div class="form-group">
+                <label class="form-label" for="name">Your Name *</label>
+                <input type="text" id="name" name="name" class="form-input" required placeholder="Enter your name">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address *</label>
+                <input type="email" id="email" name="email" class="form-input" required placeholder="your@email.com">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="subject">Subject *</label>
+                <select id="subject" name="subject" class="form-input" required>
+                  <option value="">Select a topic</option>
+                  <option value="general">General Question</option>
+                  <option value="order">Order Inquiry</option>
+                  <option value="custom">Custom Request</option>
+                  <option value="license">License Question</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">Message *</label>
+                <textarea id="message" name="message" class="form-input" rows="5" required placeholder="Tell us how we can help you..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send Message ✉️</button>
+            </form>
+
+            <!-- Success Message (hidden by default) -->
+            <div class="form-success hidden" id="form-success">
+              <div class="success-icon">🎨</div>
+              <h3>Message Sent Successfully!</h3>
+              <p>Thank you for reaching out! We'll get back to you within 24-48 hours.</p>
+              <button class="btn btn-secondary" onclick="resetContactForm()" style="margin-top: 1.5rem;">
+                Send Another Message
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div style="margin-top: 4rem;">
+          <h2 class="section-title">Frequently Asked Questions ❓</h2>
+
+          <div style="display: grid; gap: 1.5rem; max-width: 800px; margin: 0 auto;">
+            <div style="background: var(--color-white); padding: 1.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-coral); margin-bottom: 0.5rem;">
+                What file formats do you offer?
+              </h3>
+              <p style="color: var(--color-text-light);">
+                Most of our clipart is available in PNG (with transparent background) and SVG formats. Some collections also include AI (Adobe Illustrator) files. Check each product page for specific formats included.
+              </p>
+            </div>
+
+            <div style="background: var(--color-white); padding: 1.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-coral); margin-bottom: 0.5rem;">
+                Can I use these for commercial projects?
+              </h3>
+              <p style="color: var(--color-text-light);">
+                Yes! All our products come with a standard commercial license that allows you to use them in client projects, products for sale, marketing materials, and more. Please check our terms of use for specific details.
+              </p>
+            </div>
+
+            <div style="background: var(--color-white); padding: 1.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-coral); margin-bottom: 0.5rem;">
+                How do I download my purchases?
+              </h3>
+              <p style="color: var(--color-text-light);">
+                After purchase, you'll receive an email with download links. You can also access your downloads from your account dashboard. Files are available instantly after payment is processed.
+              </p>
+            </div>
+
+            <div style="background: var(--color-white); padding: 1.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-coral); margin-bottom: 0.5rem;">
+                Do you offer refunds?
+              </h3>
+              <p style="color: var(--color-text-light);">
+                Since our products are digital, we cannot offer refunds once files have been downloaded. However, if you experience any issues with your download, please contact us and we'll make it right!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="container">
+      <div class="newsletter">
+        <h3>Join Our Creative Community! 🎨</h3>
+        <p>Subscribe to get exclusive discounts, new arrivals, and creative inspiration delivered to your inbox!</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); cart.showNotification('Thanks for subscribing! 🎨');">
+          <input type="email" class="form-input" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-section">
+          <h3>✨ RetroClips</h3>
+          <p>Beautiful hand-painted watercolor clipart inspired by 80s-90s vintage aesthetics. Made with love for creative minds!</p>
+          <div class="social-links">
+            <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">📷</a>
+            <a href="https://pinterest.com" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">📌</a>
+            <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">🐦</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <div class="footer-links">
+            <a href="gallery.html?category=flowers">Flowers</a>
+            <a href="gallery.html?category=nature">Nature</a>
+            <a href="gallery.html?category=animals">Animals</a>
+            <a href="gallery.html?category=patterns">Patterns</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>Support</h3>
+          <div class="footer-links">
+            <a href="contact.html">FAQ</a>
+            <a href="contact.html">Shipping</a>
+            <a href="contact.html">Returns</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Made with 💕 and lots of coffee | © 2025 RetroClips Store</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    function resetContactForm() {
+      document.getElementById('contact-form').reset();
+      document.getElementById('contact-form').style.display = 'block';
+      document.getElementById('form-success').classList.add('hidden');
+    }
+
+    // Custom form submission handler
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('contact-form');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          // Simulate form submission
+          const formData = new FormData(form);
+          const data = Object.fromEntries(formData);
+
+          // Save to localStorage (demo)
+          const messages = JSON.parse(localStorage.getItem('contact-messages') || '[]');
+          messages.push({ ...data, date: new Date().toISOString() });
+          localStorage.setItem('contact-messages', JSON.stringify(messages));
+
+          // Show success message
+          form.style.display = 'none';
+          document.getElementById('form-success').classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
